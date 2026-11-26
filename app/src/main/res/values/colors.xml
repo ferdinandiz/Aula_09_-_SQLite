@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="verde_escuro">#075B45</color>
+    <color name="verde_android">#138B65</color>
+    <color name="verde_claro">#E8F5EF</color>
+    <color name="texto_principal">#183329</color>
+    <color name="texto_secundario">#5B716A</color>
+    <color name="fundo_tela">#F2F6F4</color>
+    <color name="branco">#FFFFFF</color>
+    <color name="borda_input">#CEDDD5</color>
+    <color name="fundo_desabilitado">#EDF1EF</color>
+    <color name="vermelho">#B03B46</color>
+</resources>

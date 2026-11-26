@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fundo_tela"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:focusableInTouchMode="true"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <Button
+            android:id="@+id/btnVoltar"
+            style="@style/BotaoAula09"
+            android:layout_width="wrap_content"
+            android:layout_height="50dp"
+            android:background="@drawable/bg_botao_neutro"
+            android:text="@string/voltar"
+            android:textColor="@color/verde_escuro" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/editar_titulo"
+            android:textColor="@color/texto_principal"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:layout_marginBottom="20dp"
+            android:text="@string/editar_subtitulo"
+            android:textColor="@color/texto_secundario"
+            android:textSize="15sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card"
+            android:elevation="2dp"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                style="@style/RotuloAula09"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:labelFor="@id/edCod"
+                android:text="@string/label_codigo" />
+
+            <EditText
+                android:id="@+id/edCod"
+                style="@style/CampoAula09"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="15dp"
+                android:background="@drawable/bg_input_desabilitado"
+                android:focusable="false"
+                android:clickable="false"
+                android:inputType="number"
+                android:importantForAutofill="no" />
+
+            <TextView
+                style="@style/RotuloAula09"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:labelFor="@id/edNome"
+                android:text="@string/label_nome" />
+
+            <EditText
+                android:id="@+id/edNome"
+                style="@style/CampoAula09"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="15dp"
+                android:hint="@string/hint_nome"
+                android:inputType="textPersonName|textCapWords"
+                android:imeOptions="actionNext" />
+
+            <TextView
+                style="@style/RotuloAula09"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:labelFor="@id/edTel"
+                android:text="@string/label_telefone" />
+
+            <EditText
+                android:id="@+id/edTel"
+                style="@style/CampoAula09"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="15dp"
+                android:hint="@string/hint_telefone"
+                android:inputType="phone"
+                android:imeOptions="actionNext" />
+
+            <TextView
+                style="@style/RotuloAula09"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:labelFor="@id/edEmail"
+                android:text="@string/label_email" />
+
+            <EditText
+                android:id="@+id/edEmail"
+                style="@style/CampoAula09"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:layout_marginTop="5dp"
+                android:hint="@string/hint_email"
+                android:inputType="textEmailAddress"
+                android:imeOptions="actionDone" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnSalvarEdicao"
+            style="@style/BotaoAula09"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/bg_botao_primario"
+            android:text="@string/salvar_alteracoes"
+            android:textColor="@color/branco" />
+
+        <Button
+            android:id="@+id/btnExcluirEdicao"
+            style="@style/BotaoAula09"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_botao_perigo"
+            android:text="@string/excluir_pessoa"
+            android:textColor="@color/vermelho" />
+    </LinearLayout>
+</ScrollView>
